@@ -4,4 +4,4 @@ xgboost
 shap
 fastapi
 streamlit
-pyarrowpyarrow
+pyarrow

@@ -1,6 +1,19 @@
+# VEYRITH
+# Explainable fraud detection. Resume project, deadline 31 Dec 2026.
+
+## Exclude data files (never commit these per CLAUDE.md rule)
 data/
-.env
-kaggle.json
+
+## Python virtual environment
 .venv/
+venv/
+
+## Python bytecode cache
 __pycache__/
+*.py[cod]
+
+## Environment variables
+.env
+
+## IPython/Jupyter
 .ipynb_checkpoints/

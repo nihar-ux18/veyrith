@@ -4,6 +4,14 @@
 
 VEYRITH scores card transactions for fraud risk, shows what pushed each score up, and suggests an action.
 
+## Screenshots
+
+![Dashboard overview](screenshots/dashboard.png)
+
+![Case view with reasons](screenshots/case.png)
+
+![High-risk alerts by category](screenshots/chart.png)
+
 ## How it works
 
 Transaction → behaviour features → XGBoost score → SHAP reasons → risk level and action → dashboard

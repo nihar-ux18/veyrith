@@ -6,10 +6,13 @@ VEYRITH scores card transactions for fraud risk, shows what pushed each score up
 
 ## Screenshots
 
+### Fraud Risk Dashboard
 ![Dashboard overview](screenshots/dashboard.png)
 
+### Case Explanation: Why a Transaction Was Flagged
 ![Case view with reasons](screenshots/case.png)
 
+### High-Risk Alerts by Category
 ![High-risk alerts by category](screenshots/chart.png)
 
 ## How it works

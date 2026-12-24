@@ -1,6 +1,9 @@
 # VEYRITH: Explainable Fraud Detection and Risk Intelligence
 
-**Live demo:** https://veyrith.streamlit.app/
+**Live app:** https://veyrith-ai.vercel.app  
+**API docs:** https://veyrith.onrender.com/docs
+
+The API runs on a free server, so the first load can take about a minute.
 
 VEYRITH scores card transactions for fraud risk, shows what pushed each score up, and suggests an action.
 

@@ -1,6 +1,6 @@
-"""VEYRITH API. Run from the project root: uvicorn api:app --reload"""
 from typing import Literal
 
+import os
 import joblib
 import pandas as pd
 from fastapi import FastAPI, HTTPException
@@ -18,8 +18,9 @@ scored["time"] = scored["trans_date_trans_time"].astype(str)
 COLUMNS = ["id", "time", "amt", "category", "score", "level", "action"]
 
 app = FastAPI(title="VEYRITH API")
-app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:3000"],
-                   allow_methods=["*"], allow_headers=["*"])
+app.add_middleware(CORSMiddleware,
+                    allow_origins=["http://localhost:3000", os.getenv("FRONTEND_URL", "")],
+                    allow_methods=["*"], allow_headers=["*"])
 
 
 class Transaction(BaseModel):
